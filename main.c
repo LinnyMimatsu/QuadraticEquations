@@ -1,5 +1,5 @@
 /*
- * Name: Dominic Pressler
+ * Name: Linn
  * Description: Calculates the roots of a quadratic equation
  * Date: 09/03/25
  */
